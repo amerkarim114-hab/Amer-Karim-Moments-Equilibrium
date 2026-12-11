@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-moments-equilibrium",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moments, lever balance, beam reactions and centre of mass for Thanawiya statics, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
